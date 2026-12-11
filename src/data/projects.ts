@@ -1,8 +1,8 @@
 export type ProjectStatusLabel =
   | 'Previous Experience'
-  | 'Completed Practice Project'
+  | 'Practice Project'
   | 'Academic Project'
-  | 'Sample Project – In Development';
+  | 'Planned Project / In Development';
 
 export type ProjectCategory =
   | 'Administrative & Documents'
@@ -119,7 +119,7 @@ export const projectsList: ProjectCaseStudy[] = [
     number: '02',
     title: 'Email Management & Inbox Organisation',
     category: 'Email & Customer Support',
-    status: 'Completed Practice Project',
+    status: 'Practice Project',
     featured: true,
     shortSummary:
       'Completed Gmail practice project implementing labels, automated filters, prioritisation rules and professional response templates.',
@@ -159,20 +159,20 @@ export const projectsList: ProjectCaseStudy[] = [
       {
         id: 'p02-labels',
         label: 'Evidence Slot 1: Gmail Label Structure',
-        caption: 'Save screenshot as public/evidence/project-02-gmail-labels.png',
-        imagePath: '/evidence/project-02-gmail-labels.png',
+        caption: 'Gmail label hierarchy mockup (public/evidence/project-02-gmail-labels.jpg)',
+        imagePath: '/evidence/project-02-gmail-labels.jpg',
       },
       {
         id: 'p02-filters',
         label: 'Evidence Slot 2: Gmail Filter Configuration',
-        caption: 'Save screenshot as public/evidence/project-02-gmail-filters.png',
-        imagePath: '/evidence/project-02-gmail-filters.png',
+        caption: 'Gmail filter configuration mockup (public/evidence/project-02-gmail-filters.jpg)',
+        imagePath: '/evidence/project-02-gmail-filters.jpg',
       },
       {
         id: 'p02-inbox',
         label: 'Evidence Slot 3: Organised Inbox & Templates',
-        caption: 'Save screenshot as public/evidence/project-02-gmail-inbox.png',
-        imagePath: '/evidence/project-02-gmail-inbox.png',
+        caption: 'Organised Gmail inbox & response template mockup (public/evidence/project-02-gmail-inbox.jpg)',
+        imagePath: '/evidence/project-02-gmail-inbox.jpg',
       },
     ],
     learningOutcomes: [
@@ -185,12 +185,12 @@ export const projectsList: ProjectCaseStudy[] = [
   {
     id: 'project-03-document-preparation',
     number: '03',
-    title: 'Document Preparation & Administrative Support',
+    title: 'Business Documentation & Document Preparation',
     category: 'Administrative & Documents',
     status: 'Previous Experience',
     featured: true,
     shortSummary:
-      'Preparing formatted business letters, branded letterheads and structured administrative correspondence.',
+      'Preparing formatted business letters, reports, meeting agendas, formal correspondence and branded letterhead layouts.',
     overview:
       'Demonstrates practical experience creating clean, well-formatted business documents, formal letters and reusable letterhead templates suitable for small business administration.',
     scenario:
@@ -275,7 +275,7 @@ export const projectsList: ProjectCaseStudy[] = [
     number: '05',
     title: 'Customer Support & Enquiry Management',
     category: 'Email & Customer Support',
-    status: 'Sample Project – In Development',
+    status: 'Planned Project / In Development',
     shortSummary:
       'Planned customer support simulation covering enquiry templates, complaint acknowledgement and an order enquiry tracker.',
     overview:
@@ -422,7 +422,7 @@ export const projectsList: ProjectCaseStudy[] = [
       'Make recurring document retrieval effortless for team members.',
     ],
     tasksPerformed: [
-      'Set up Trello boards with clear status lists (To Do, In Progress, Waiting on Client, Done).',
+      'Set up Trello boards with clear status lists (To Do, In Progress, Completed).',
       'Organised digital folders by department, year and document category in Google Drive.',
       'Applied consistent file naming standards (YYYY-MM-DD_Category_DocumentName).',
       'Tracked task due dates, checklists and status updates.',
@@ -491,20 +491,20 @@ export const projectsList: ProjectCaseStudy[] = [
       {
         id: 'p09-storefront',
         label: 'Evidence Slot 1: Product Catalogue View',
-        caption: 'Save screenshot as public/evidence/project-09-storefront.png',
-        imagePath: '/evidence/project-09-storefront.png',
+        caption: 'E-commerce storefront catalogue view (public/evidence/project-09-storefront.jpg)',
+        imagePath: '/evidence/project-09-storefront.jpg',
       },
       {
         id: 'p09-search',
         label: 'Evidence Slot 2: Product Search & Details',
-        caption: 'Save screenshot as public/evidence/project-09-product-search.png',
-        imagePath: '/evidence/project-09-product-search.png',
+        caption: 'Product search and item details view (public/evidence/project-09-product-search.jpg)',
+        imagePath: '/evidence/project-09-product-search.jpg',
       },
       {
         id: 'p09-checkout',
         label: 'Evidence Slot 3: Shopping Bag & Checkout Summary',
-        caption: 'Save screenshot as public/evidence/project-09-checkout.png',
-        imagePath: '/evidence/project-09-checkout.png',
+        caption: 'Shopping bag and checkout summary view (public/evidence/project-09-checkout.jpg)',
+        imagePath: '/evidence/project-09-checkout.jpg',
       },
     ],
     liveUrl: 'https://commerce-coral-zeta-73.vercel.app/',
@@ -521,7 +521,7 @@ export const projectsList: ProjectCaseStudy[] = [
     number: '10',
     title: 'Social Media Administrative Support',
     category: 'Organisation & Operations',
-    status: 'Sample Project – In Development',
+    status: 'Planned Project / In Development',
     shortSummary:
       'Planned 7-day content calendar, sample Canva graphics and post scheduling workflow for a fictional small business.',
     overview:
@@ -564,7 +564,7 @@ export const projectsList: ProjectCaseStudy[] = [
     number: '11',
     title: 'Business Expense Tracking',
     category: 'Data & Research',
-    status: 'Sample Project – In Development',
+    status: 'Planned Project / In Development',
     shortSummary:
       'Planned small business expense tracking spreadsheet featuring categories, formulas and a monthly summary.',
     overview:
@@ -605,7 +605,7 @@ export const projectsList: ProjectCaseStudy[] = [
     number: '12',
     title: 'Complete General Virtual Assistant Simulation',
     category: 'Organisation & Operations',
-    status: 'Sample Project – In Development',
+    status: 'Planned Project / In Development',
     shortSummary:
       'Planned one-week end-to-end General VA simulation uniting email, scheduling, research, data entry, customer support and file management.',
     overview:

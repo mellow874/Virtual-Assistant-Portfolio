@@ -13,6 +13,7 @@ import {
 import { siteContent } from '../data/siteContent';
 import { servicesList } from '../data/services';
 import { projectsList, type ProjectCaseStudy } from '../data/projects';
+import { Link } from '../router';
 import './Hero.css';
 
 interface HeroProps {
@@ -42,13 +43,13 @@ export const Hero: React.FC<HeroProps> = ({ onSelectProject }) => {
             <p className="hero__intro">{siteContent.hero.intro}</p>
 
             <div className="hero__cta-row">
-              <a href="#portfolio" className="btn btn--primary">
+              <Link to="/portfolio" className="btn btn--primary">
                 {siteContent.hero.primaryCta}
                 <ArrowRight size={17} />
-              </a>
-              <a href="#contact" className="btn btn--secondary">
+              </Link>
+              <Link to="/contact" className="btn btn--secondary">
                 {siteContent.hero.secondaryCta}
-              </a>
+              </Link>
             </div>
 
             <p className="hero__availability">
@@ -108,15 +109,15 @@ export const Hero: React.FC<HeroProps> = ({ onSelectProject }) => {
               <span className="eyebrow">Core Support Areas</span>
               <h2 className="home-band__title">Practical Day-to-Day Business Support</h2>
             </div>
-            <a href="#services" className="btn btn--secondary btn--sm">
-              Explore All 10 Services
+            <Link to="/services" className="btn btn--secondary btn--sm">
+              Explore All Services
               <ArrowRight size={15} />
-            </a>
+            </Link>
           </div>
 
           <div className="core-preview-grid">
             {coreServicesPreview.map((service) => (
-              <a key={service.id} href="#services" className="core-preview-card card">
+              <Link key={service.id} to="/services" className="core-preview-card card">
                 <div className="core-preview-card__top">
                   <span className="core-preview-card__num">{service.number}</span>
                   <span className="status-badge status-badge--experienced">
@@ -125,7 +126,7 @@ export const Hero: React.FC<HeroProps> = ({ onSelectProject }) => {
                 </div>
                 <h3>{service.title}</h3>
                 <p>{service.summary}</p>
-              </a>
+              </Link>
             ))}
           </div>
         </div>
@@ -143,10 +144,10 @@ export const Hero: React.FC<HeroProps> = ({ onSelectProject }) => {
                 work.
               </p>
             </div>
-            <a href="#portfolio" className="btn btn--secondary btn--sm">
+            <Link to="/portfolio" className="btn btn--secondary btn--sm">
               View All 12 Projects
               <ArrowRight size={15} />
-            </a>
+            </Link>
           </div>
 
           <div className="selected-projects-grid">
@@ -158,7 +159,7 @@ export const Hero: React.FC<HeroProps> = ({ onSelectProject }) => {
                     className={`status-badge ${
                       project.status === 'Previous Experience'
                         ? 'status-badge--experienced'
-                        : project.status === 'Completed Practice Project'
+                        : project.status === 'Practice Project'
                           ? 'status-badge--completed'
                           : project.status === 'Academic Project'
                             ? 'status-badge--academic'

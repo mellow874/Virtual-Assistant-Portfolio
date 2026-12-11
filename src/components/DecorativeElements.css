@@ -1,0 +1,164 @@
+.page-banner {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--pink-warm-cream) 0%, var(--pink-soft-blush) 58%, rgba(234, 188, 197, 0.42) 100%);
+  padding-block: clamp(2.8rem, 5.5vw, 4.4rem);
+  border-bottom: 1px solid rgba(213, 143, 158, 0.35);
+}
+
+.page-banner__shapes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.page-banner__blob {
+  position: absolute;
+}
+
+.page-banner__blob--top {
+  top: -120px;
+  right: -90px;
+  width: min(520px, 60vw);
+  height: auto;
+}
+
+.page-banner__blob--bottom {
+  bottom: -140px;
+  left: -80px;
+  width: min(380px, 45vw);
+  height: auto;
+}
+
+.page-banner__botanical {
+  position: absolute;
+  right: 4%;
+  bottom: -10px;
+  width: 170px;
+  height: 170px;
+  opacity: 0.85;
+}
+
+.page-banner__inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 2rem;
+  align-items: center;
+}
+
+.page-banner__content {
+  max-width: 720px;
+}
+
+.page-banner__top-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.9rem;
+}
+
+.page-banner__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.34rem 0.85rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--pink-white);
+  border: 1px solid rgba(213, 143, 158, 0.55);
+  color: var(--pink-deep-rose);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.page-banner__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.32rem 0.78rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--pink-rose);
+  color: var(--pink-deep-brown);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.page-banner__title {
+  font-size: clamp(2.1rem, 4vw, 3.2rem);
+  line-height: 1.12;
+  color: var(--pink-deep-brown);
+  margin-bottom: 0.85rem;
+}
+
+.page-banner__subtitle {
+  font-size: 1.03rem;
+  line-height: 1.7;
+  color: var(--color-deep-brown-75);
+  max-width: 62ch;
+}
+
+.page-banner__aside {
+  min-width: 260px;
+}
+
+/* Rich pink surface helpers for subpages */
+.subpage-band--cream {
+  background-color: var(--pink-warm-cream);
+}
+
+.subpage-band--blush {
+  background-color: var(--pink-soft-blush);
+}
+
+.subpage-band--rose-tint {
+  background: linear-gradient(180deg, var(--pink-soft-blush) 0%, rgba(234, 188, 197, 0.35) 100%);
+}
+
+.subpage-band--white {
+  background-color: var(--pink-white);
+}
+
+.botanical-divider {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-block: 2.25rem;
+  opacity: 0.75;
+}
+
+.botanical-divider__line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(213, 143, 158, 0.55), transparent);
+}
+
+/* Editorial card with layered rose backdrop */
+.editorial-frame {
+  position: relative;
+}
+
+.editorial-frame::before {
+  content: '';
+  position: absolute;
+  inset: 14px -14px -14px 14px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, var(--pink-rose), var(--pink-soft-blush));
+  z-index: 0;
+}
+
+.editorial-frame > * {
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 900px) {
+  .page-banner__inner {
+    grid-template-columns: 1fr;
+  }
+  .page-banner__botanical {
+    display: none;
+  }
+}

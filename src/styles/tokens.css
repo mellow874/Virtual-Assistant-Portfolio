@@ -46,4 +46,30 @@
   /* Transitions */
   --transition-fast: 180ms cubic-bezier(0.22, 1, 0.36, 1);
   --transition-base: 260ms cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Richer Pink Brand Identity Tokens (used on subpages & active nav indicators) */
+  --pink-warm-cream: #FFF7F3;
+  --pink-soft-blush: #F8E1E3;
+  --pink-rose: #EABCC5;
+  --pink-dusty-rose: #D58F9E;
+  --pink-deep-rose: #B9677E;
+  --pink-soft-mocha: #A98C80;
+  --pink-deep-brown: #594640;
+  --pink-white: #FFFFFF;
+}
+
+/* Subpage scope: applies richer, more recognisable pink identity while keeping homepage unchanged */
+.subpage {
+  --color-cream: var(--pink-warm-cream);
+  --color-blush: var(--pink-soft-blush);
+  --color-nude: var(--pink-rose);
+  --color-dusty-rose: var(--pink-dusty-rose);
+  --color-dusty-rose-dark: var(--pink-deep-rose);
+  --color-soft-mocha: var(--pink-soft-mocha);
+  --color-deep-brown: var(--pink-deep-brown);
+  --color-border-subtle: rgba(213, 143, 158, 0.3);
+  --color-border-strong: rgba(185, 103, 126, 0.45);
+  --color-dusty-rose-soft: rgba(234, 188, 197, 0.28);
+  --shadow-focus: 0 0 0 3px rgba(185, 103, 126, 0.3);
+  background-color: var(--pink-warm-cream);
 }

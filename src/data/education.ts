@@ -1,63 +1,80 @@
-export type EducationKind =
-  | 'Education'
-  | 'Certificate'
-  | 'Short Course'
-  | 'Training Programme'
-  | 'Professional Development';
+export type TimelineKind = 'Education' | 'Work Experience' | 'Internship' | 'Volunteer';
 
-export interface EducationEntry {
+export interface TimelineEntry {
   id: string;
-  kind: EducationKind;
+  kind: TimelineKind;
   title: string;
-  institution: string;
-  period: string;
-  status: 'Placeholder – Ready to Update' | 'In Progress';
+  organisation: string;
+  period?: string;
   description: string;
+  vaRelevance: string[];
 }
 
-/**
- * Placeholder entries only — no qualifications or certificates have been invented.
- * Replace or remove entries here as you add your verified education and training details.
- */
-export const initialEducationEntries: EducationEntry[] = [
+export const portfolioReferenceUrl = 'https://portfolio-web-8sjv.vercel.app/';
+
+export const educationAndExperienceTimeline: TimelineEntry[] = [
   {
-    id: 'edu-1',
+    id: 'melsoft-bd-volunteer',
+    kind: 'Volunteer',
+    title: 'Business Developer (Volunteer)',
+    organisation: 'Melsoft Academy',
+    period: 'October 2025 – January 2026',
+    description:
+      'Supported business development operations through structured research, tender preparation and formal documentation.',
+    vaRelevance: [
+      'Business research and documentation',
+      'Tender research and bid preparation',
+      'Organising operational information for decision-makers',
+    ],
+  },
+  {
+    id: 'skillhub-junior-dev',
+    kind: 'Work Experience',
+    title: 'Junior Software Developer',
+    organisation: 'SkillHub International',
+    description:
+      'Co-developed and maintained the SkillHub International learning platform while working closely with structured course data and quality assurance.',
+    vaRelevance: [
+      'Co-developing and maintaining the SkillHub International learning platform',
+      'Working with structured course and learnership information',
+      'Quality assurance, testing and attention to detail',
+    ],
+  },
+  {
+    id: 'melsoft-intern-cyber',
+    kind: 'Internship',
+    title: 'Software Development Intern & Cybersecurity Facilitator',
+    organisation: 'Melsoft Academy',
+    description:
+      'Combined technical facilitation and LMS administration with structured student record-keeping and educational resource preparation.',
+    vaRelevance: [
+      'LMS administration',
+      'Managing structured student audit spreadsheets',
+      'Preparing educational documents and resources',
+    ],
+  },
+  {
+    id: 'melsoft-learnership',
     kind: 'Education',
-    title: 'Software Development Studies / Academic Foundation (Update Title)',
-    institution: 'Add Institution Name',
-    period: 'Add Dates',
-    status: 'Placeholder – Ready to Update',
+    title: 'Software Development Learnership, NQF Level 5',
+    organisation: 'Melsoft Academy',
     description:
-      'Placeholder for your formal education details, including your academic software development studies referenced in the E-commerce Website project.',
+      'Completed formal NQF Level 5 training in software development, strengthening logical problem-solving, digital confidence and structured workflows.',
+    vaRelevance: [
+      'Strong digital fluency and comfort learning new online tools',
+      'Structured problem-solving and calm troubleshooting',
+      'Clear technical and operational documentation habits',
+    ],
   },
-  {
-    id: 'edu-2',
-    kind: 'Certificate',
-    title: 'Virtual Assistant / Administrative Certificate (Placeholder)',
-    institution: 'Add Provider or Issuing Organisation',
-    period: 'Add Completion Date',
-    status: 'Placeholder – Ready to Update',
-    description:
-      'Add verified certificates here once completed. Nothing is claimed until you supply the exact credential details.',
-  },
-  {
-    id: 'edu-3',
-    kind: 'Short Course',
-    title: 'Short Courses & Software Training (Placeholder)',
-    institution: 'Add Learning Platform',
-    period: 'Ongoing',
-    status: 'Placeholder – Ready to Update',
-    description:
-      'Space for completed spreadsheet, CRM, customer support or digital productivity short courses.',
-  },
-  {
-    id: 'edu-4',
-    kind: 'Professional Development',
-    title: 'Self-Directed VA Practice & Portfolio Development',
-    institution: 'Independent Practice Projects',
-    period: 'Ongoing',
-    status: 'In Progress',
-    description:
-      'Actively completing simulated customer support, social media calendar, expense tracking and full-week General VA case studies.',
-  },
+];
+
+export const relevantExperienceHighlights: string[] = [
+  'Co-developing and maintaining the SkillHub International learning platform',
+  'Working with structured course and learnership information',
+  'Quality assurance and testing',
+  'Business research and documentation',
+  'Tender research and bid preparation',
+  'LMS administration',
+  'Managing structured student audit spreadsheets',
+  'Preparing educational documents and resources',
 ];

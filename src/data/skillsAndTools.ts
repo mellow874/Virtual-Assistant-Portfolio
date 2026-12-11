@@ -8,161 +8,153 @@ export interface SkillCategory {
 export const skillCategories: SkillCategory[] = [
   {
     id: 'administrative',
-    title: 'Administrative',
-    description: 'Day-to-day correspondence, scheduling and structured record-keeping.',
+    title: 'Administrative Support',
+    description: 'Day-to-day correspondence, scheduling, documentation and structured record-keeping.',
     skills: [
-      'Document preparation',
+      'Document preparation & formatting',
       'Business correspondence',
-      'Email organisation',
-      'Scheduling',
-      'Record keeping',
+      'Email inbox organisation',
+      'Appointment scheduling',
+      'Record keeping & audits',
     ],
   },
   {
     id: 'digital-organisational',
     title: 'Digital & Organisational',
-    description: 'Keeping spreadsheets, files, research and task lists orderly and searchable.',
+    description: 'Keeping spreadsheets, cloud folders, research and task boards orderly and searchable.',
     skills: [
-      'Data entry',
-      'Spreadsheet organisation',
-      'Digital file management',
-      'Internet research',
-      'Task tracking',
+      'Spreadsheet data entry & cleaning',
+      'Digital folder & naming conventions',
+      'Internet research & verification',
+      'Task tracking & follow-ups',
+      'LMS & educational administration',
     ],
   },
   {
     id: 'customer-business',
-    title: 'Customer & Business Support',
-    description: 'Clear communication and dependable upkeep of customer and booking records.',
+    title: 'Customer & Business Operations',
+    description: 'Clear communication, CRM record upkeep and organised business support.',
     skills: [
-      'Customer communication',
-      'CRM administration',
       'Customer record management',
-      'Appointment coordination',
-    ],
-  },
-  {
-    id: 'technical-digital',
-    title: 'Technical & Digital',
-    description: 'Practical web literacy from software development training applied to operations.',
-    skills: [
-      'Website development fundamentals',
-      'E-commerce workflows',
-      'Digital platform navigation',
-      'Technical troubleshooting',
+      'CRM administration',
+      'Enquiry tracking & templates',
+      'Tender research & bid documentation',
+      'Quality assurance & detail checks',
     ],
   },
 ];
 
-export type ToolCategoryKey = 'experienced' | 'familiar' | 'learning';
+export type ToolReadinessLabel = 'Practical Experience' | 'Familiar With' | 'Currently Learning';
 
 export interface ToolItem {
   id: string;
   name: string;
-  category: ToolCategoryKey;
+  label: ToolReadinessLabel;
   note: string;
 }
 
-export const toolCategoryMeta: Record<
-  ToolCategoryKey,
-  { title: string; subtitle: string }
-> = {
-  experienced: {
-    title: 'Tools I Have Practical Experience Using',
-    subtitle: 'Platforms used across administrative, workplace and practice tasks.',
-  },
-  familiar: {
-    title: 'Tools I Am Familiar With',
-    subtitle: 'Tools I have navigated or used in supporting contexts and continue to practise.',
-  },
-  learning: {
-    title: 'Tools I Am Currently Learning',
-    subtitle: 'Tools I am actively exploring to expand my operational support toolkit.',
-  },
-};
-
-/**
- * Editable default tools list.
- * You can edit these directly in code OR use the "Manage Tool Categories" toggle
- * right in the Tools section of the website (saved in browser localStorage).
- */
-export const initialToolsList: ToolItem[] = [
-  {
-    id: 'gmail',
-    name: 'Gmail',
-    category: 'experienced',
-    note: 'Labels, filters, categorisation & response templates',
-  },
-  {
-    id: 'google-workspace',
-    name: 'Google Workspace',
-    category: 'experienced',
-    note: 'Docs, Sheets, Drive & daily cloud collaboration',
-  },
-  {
-    id: 'google-sheets',
-    name: 'Google Sheets',
-    category: 'experienced',
-    note: 'Structured records, sorting, filtering & basic formulas',
-  },
-  {
-    id: 'google-drive',
-    name: 'Google Drive',
-    category: 'experienced',
-    note: 'Shared folders, naming conventions & file organisation',
-  },
-  {
-    id: 'microsoft-word',
-    name: 'Microsoft Word',
-    category: 'experienced',
-    note: 'Business letters, letterheads & document formatting',
-  },
-  {
-    id: 'microsoft-excel',
-    name: 'Microsoft Excel',
-    category: 'experienced',
-    note: 'Data entry, tabular cleaning & record tracking',
-  },
+export const practicalExperienceTools: ToolItem[] = [
   {
     id: 'calendly',
     name: 'Calendly',
-    category: 'experienced',
-    note: 'Booking links, availability windows & confirmations',
-  },
-  {
-    id: 'trello',
-    name: 'Trello',
-    category: 'experienced',
-    note: 'Task boards, status lists & workflow tracking',
-  },
-  {
-    id: 'internal-crm',
-    name: 'Internal Company CRM System',
-    category: 'experienced',
-    note: 'Previous workplace customer record updates & follow-ups',
+    label: 'Practical Experience',
+    note: 'Booking links, availability windows, buffers & scheduling coordination',
   },
   {
     id: 'canva',
     name: 'Canva',
-    category: 'familiar',
-    note: 'Used for basic layouts, letterheads & social post practice',
+    label: 'Practical Experience',
+    note: 'Basic visual layouts, branded letterheads & simple social graphics',
   },
   {
     id: 'hubspot',
     name: 'HubSpot',
-    category: 'familiar',
-    note: 'Used and explored for contact organisation & CRM workflows',
+    label: 'Familiar With',
+    note: 'Explored for contact organisation, pipelines & CRM workflows',
+  },
+  {
+    id: 'trello',
+    name: 'Trello',
+    label: 'Practical Experience',
+    note: 'Task boards, status lists (To Do, In Progress, Completed) & checklists',
+  },
+  {
+    id: 'gmail',
+    name: 'Gmail',
+    label: 'Practical Experience',
+    note: 'Labels, automated filters, priority triage & response templates',
+  },
+  {
+    id: 'internal-crm',
+    name: 'Company Internal CRM System',
+    label: 'Practical Experience',
+    note: 'Previous workplace experience updating customer records, statuses & follow-up logs',
+  },
+];
+
+export interface TechnicalSkillItem {
+  name: string;
+  context: string;
+}
+
+export const technicalBackgroundTools: TechnicalSkillItem[] = [
+  { name: 'React', context: 'Frontend component interfaces' },
+  { name: 'Next.js', context: 'Full-stack web applications' },
+  { name: 'TypeScript', context: 'Structured, type-safe code' },
+  { name: 'Node.js', context: 'Server-side JavaScript' },
+  { name: 'Express', context: 'REST API routing' },
+  { name: 'Supabase', context: 'Database & auth workflows' },
+  { name: 'PostgreSQL', context: 'Relational data structure' },
+  { name: 'Git', context: 'Version control & collaboration' },
+];
+
+export const toolsToDevelopFurther: ToolItem[] = [
+  {
+    id: 'google-docs',
+    name: 'Google Docs',
+    label: 'Familiar With',
+    note: 'Building deeper template, formatting & collaborative review fluency',
+  },
+  {
+    id: 'google-sheets',
+    name: 'Google Sheets',
+    label: 'Familiar With',
+    note: 'Developing stronger formula, data validation & tracker habits',
+  },
+  {
+    id: 'google-drive',
+    name: 'Google Drive',
+    label: 'Familiar With',
+    note: 'Practising shared folder permissions & structured filing systems',
+  },
+  {
+    id: 'google-calendar',
+    name: 'Google Calendar',
+    label: 'Familiar With',
+    note: 'Coordinating time-zone invites, recurring blocks & reminders',
+  },
+  {
+    id: 'microsoft-word',
+    name: 'Microsoft Word',
+    label: 'Familiar With',
+    note: 'Refining formal correspondence, reports & letterhead layouts',
+  },
+  {
+    id: 'microsoft-excel',
+    name: 'Microsoft Excel',
+    label: 'Familiar With',
+    note: 'Expanding sorting, filtering & everyday business formulas',
   },
   {
     id: 'zoom',
     name: 'Zoom',
-    category: 'familiar',
-    note: 'Meeting links, scheduling support & virtual call readiness',
+    label: 'Currently Learning',
+    note: 'Host controls, meeting links & virtual call coordination',
   },
   {
     id: 'slack',
     name: 'Slack',
-    category: 'learning',
-    note: 'Building fluency with team channels, threads & notifications',
+    label: 'Currently Learning',
+    note: 'Team channels, threads, reminders & async communication',
   },
 ];

@@ -6,11 +6,11 @@ export interface WhyWorkItem {
 
 export const siteContent = {
   brand: {
-    name: 'Virtual Assistant Portfolio',
-    monogram: 'VA',
+    name: 'Felicity Mncube',
+    monogram: 'FM',
     roleTitle: 'General Virtual Assistant',
     positioning:
-      'General Virtual Assistant | Administrative Support | Customer Support | Data Management | Digital Operations',
+      'General Virtual Assistant | Administrative Support | Customer Support | Data Entry | Digital Organisation',
     brandStatement:
       'Helping businesses stay organised, manage everyday tasks and provide better customer experiences through reliable virtual assistance.',
   },
@@ -74,10 +74,10 @@ export const siteContent = {
     availabilityStatement:
       'Currently available for entry-level General Virtual Assistant, Remote Administrative Assistant, Data Entry, Customer Support Assistant and E-commerce Administrative Support opportunities.',
     // Replace these placeholder details with your actual contact links before publishing.
-    emailPlaceholder: 'your.email@example.com',
-    emailIsPlaceholder: true,
-    linkedinUrl: '',
-    linkedinLabel: 'Add your LinkedIn profile URL in src/data/siteContent.ts',
+    emailPlaceholder: 'felicitymncube19@gmail.com',
+    emailIsPlaceholder: false,
+    linkedinUrl: 'https://www.linkedin.com/in/felicity-mncube-65b796322/',
+    linkedinLabel: 'Felicity Mncube | LinkedIn',
     locationNote: 'Remote / Available Online',
     responseTimeNote: 'Typically responds within 1 business day',
   },
