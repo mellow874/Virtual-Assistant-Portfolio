@@ -44,51 +44,114 @@ export const skillCategories: SkillCategory[] = [
   },
 ];
 
-export type ToolReadinessLabel = 'Practical Experience' | 'Familiar With' | 'Currently Learning';
+export type ToolReadinessLabel = 'Practical Experience' | 'Familiar With';
 
 export interface ToolItem {
   id: string;
   name: string;
   label: ToolReadinessLabel;
+  group: 'Email, Scheduling & Collaboration' | 'Documents, Spreadsheets & Cloud' | 'CRM, Task & Design';
   note: string;
 }
 
 export const practicalExperienceTools: ToolItem[] = [
   {
+    id: 'gmail',
+    name: 'Gmail',
+    label: 'Practical Experience',
+    group: 'Email, Scheduling & Collaboration',
+    note: 'Labels, automated filters, priority triage & response templates',
+  },
+  {
+    id: 'google-calendar',
+    name: 'Google Calendar',
+    label: 'Practical Experience',
+    group: 'Email, Scheduling & Collaboration',
+    note: 'Coordinating invites, recurring blocks, reminders & availability',
+  },
+  {
     id: 'calendly',
     name: 'Calendly',
     label: 'Practical Experience',
+    group: 'Email, Scheduling & Collaboration',
     note: 'Booking links, availability windows, buffers & scheduling coordination',
   },
   {
-    id: 'canva',
-    name: 'Canva',
+    id: 'zoom',
+    name: 'Zoom',
     label: 'Practical Experience',
-    note: 'Basic visual layouts, branded letterheads & simple social graphics',
+    group: 'Email, Scheduling & Collaboration',
+    note: 'Meeting links, virtual call coordination & online session facilitation',
   },
   {
-    id: 'hubspot',
-    name: 'HubSpot',
-    label: 'Familiar With',
-    note: 'Explored for contact organisation, pipelines & CRM workflows',
+    id: 'slack',
+    name: 'Slack',
+    label: 'Practical Experience',
+    group: 'Email, Scheduling & Collaboration',
+    note: 'Team channels, threads, updates & day-to-day remote collaboration',
+  },
+  {
+    id: 'google-docs',
+    name: 'Google Docs',
+    label: 'Practical Experience',
+    group: 'Documents, Spreadsheets & Cloud',
+    note: 'Drafting, formatting, templates & collaborative document review',
+  },
+  {
+    id: 'google-sheets',
+    name: 'Google Sheets',
+    label: 'Practical Experience',
+    group: 'Documents, Spreadsheets & Cloud',
+    note: 'Structured trackers, data cleaning, sorting, filtering & formulas',
+  },
+  {
+    id: 'google-drive',
+    name: 'Google Drive',
+    label: 'Practical Experience',
+    group: 'Documents, Spreadsheets & Cloud',
+    note: 'Shared folder hierarchies, naming conventions & file organisation',
+  },
+  {
+    id: 'microsoft-word',
+    name: 'Microsoft Word',
+    label: 'Practical Experience',
+    group: 'Documents, Spreadsheets & Cloud',
+    note: 'Formal business correspondence, reports & branded letterhead layouts',
+  },
+  {
+    id: 'microsoft-excel',
+    name: 'Microsoft Excel',
+    label: 'Practical Experience',
+    group: 'Documents, Spreadsheets & Cloud',
+    note: 'Data entry, audit spreadsheets, sorting, filtering & structured logs',
   },
   {
     id: 'trello',
     name: 'Trello',
     label: 'Practical Experience',
+    group: 'CRM, Task & Design',
     note: 'Task boards, status lists (To Do, In Progress, Completed) & checklists',
-  },
-  {
-    id: 'gmail',
-    name: 'Gmail',
-    label: 'Practical Experience',
-    note: 'Labels, automated filters, priority triage & response templates',
   },
   {
     id: 'internal-crm',
     name: 'Company Internal CRM System',
     label: 'Practical Experience',
+    group: 'CRM, Task & Design',
     note: 'Previous workplace experience updating customer records, statuses & follow-up logs',
+  },
+  {
+    id: 'canva',
+    name: 'Canva',
+    label: 'Practical Experience',
+    group: 'CRM, Task & Design',
+    note: 'Visual layouts, branded letterheads & social media graphics',
+  },
+  {
+    id: 'hubspot',
+    name: 'HubSpot',
+    label: 'Familiar With',
+    group: 'CRM, Task & Design',
+    note: 'Explored for contact organisation, pipelines & CRM workflows',
   },
 ];
 
@@ -106,55 +169,4 @@ export const technicalBackgroundTools: TechnicalSkillItem[] = [
   { name: 'Supabase', context: 'Database & auth workflows' },
   { name: 'PostgreSQL', context: 'Relational data structure' },
   { name: 'Git', context: 'Version control & collaboration' },
-];
-
-export const toolsToDevelopFurther: ToolItem[] = [
-  {
-    id: 'google-docs',
-    name: 'Google Docs',
-    label: 'Familiar With',
-    note: 'Building deeper template, formatting & collaborative review fluency',
-  },
-  {
-    id: 'google-sheets',
-    name: 'Google Sheets',
-    label: 'Familiar With',
-    note: 'Developing stronger formula, data validation & tracker habits',
-  },
-  {
-    id: 'google-drive',
-    name: 'Google Drive',
-    label: 'Familiar With',
-    note: 'Practising shared folder permissions & structured filing systems',
-  },
-  {
-    id: 'google-calendar',
-    name: 'Google Calendar',
-    label: 'Familiar With',
-    note: 'Coordinating time-zone invites, recurring blocks & reminders',
-  },
-  {
-    id: 'microsoft-word',
-    name: 'Microsoft Word',
-    label: 'Familiar With',
-    note: 'Refining formal correspondence, reports & letterhead layouts',
-  },
-  {
-    id: 'microsoft-excel',
-    name: 'Microsoft Excel',
-    label: 'Familiar With',
-    note: 'Expanding sorting, filtering & everyday business formulas',
-  },
-  {
-    id: 'zoom',
-    name: 'Zoom',
-    label: 'Currently Learning',
-    note: 'Host controls, meeting links & virtual call coordination',
-  },
-  {
-    id: 'slack',
-    name: 'Slack',
-    label: 'Currently Learning',
-    note: 'Team channels, threads, reminders & async communication',
-  },
 ];

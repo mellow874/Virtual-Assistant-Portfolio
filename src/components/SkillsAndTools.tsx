@@ -1,10 +1,10 @@
 import React from 'react';
-import { ArrowRight, Check, Code2, Sparkles, TrendingUp, Wrench } from 'lucide-react';
+import { ArrowRight, Check, Code2, Sparkles, Wrench } from 'lucide-react';
 import {
   practicalExperienceTools,
   skillCategories,
   technicalBackgroundTools,
-  toolsToDevelopFurther,
+  type ToolItem,
   type ToolReadinessLabel,
 } from '../data/skillsAndTools';
 import { Link } from '../router';
@@ -12,24 +12,25 @@ import { BotanicalDivider, PageHeroBanner } from './DecorativeElements';
 import './SkillsAndTools.css';
 
 const getReadinessBadgeClass = (label: ToolReadinessLabel): string => {
-  switch (label) {
-    case 'Practical Experience':
-      return 'status-badge--experienced';
-    case 'Familiar With':
-      return 'status-badge--completed';
-    case 'Currently Learning':
-      return 'status-badge--development';
-  }
+  return label === 'Practical Experience'
+    ? 'status-badge--experienced'
+    : 'status-badge--completed';
 };
+
+const toolGroups: ToolItem['group'][] = [
+  'Email, Scheduling & Collaboration',
+  'Documents, Spreadsheets & Cloud',
+  'CRM, Task & Design',
+];
 
 export const SkillsAndTools: React.FC = () => {
   return (
     <div className="subpage">
       <PageHeroBanner
         eyebrow="Capabilities & Platforms"
-        badge="Honest Skill Levels"
+        badge="Practical & Workplace Experience"
         title="Skills & Tools"
-        subtitle="A transparent overview of my administrative skills, practical VA tools, supporting technical background and tools I am actively developing further—without inflated claims."
+        subtitle="An overview of my administrative skills, the office, communication and operations tools I have practical and workplace experience using, and my supporting technical background."
       />
 
       {/* Core Skills */}
@@ -63,71 +64,52 @@ export const SkillsAndTools: React.FC = () => {
         </div>
       </section>
 
-      {/* Tools with Practical Experience & Tools to Develop Further */}
+      {/* Tools with Practical & Work Experience */}
       <section className="section subpage-band--blush">
         <div className="container">
-          <div className="tools-section-grid">
-            {/* Practical Experience */}
-            <div className="tools-panel card">
-              <div className="tools-panel__head">
-                <span className="tools-panel__icon" aria-hidden="true">
-                  <Wrench size={19} />
-                </span>
-                <div>
-                  <span className="eyebrow">Core VA Toolkit</span>
-                  <h2>Tools with Practical Experience</h2>
-                  <p>
-                    Platforms used across administrative tasks, workplace CRM updates and hands-on
-                    practice projects.
-                  </p>
-                </div>
-              </div>
+          <div className="section-header">
+            <span className="eyebrow">
+              <Wrench size={14} aria-hidden="true" />
+              Core VA Toolkit
+            </span>
+            <h2 className="section-title">Tools with Practical &amp; Workplace Experience</h2>
+            <p className="section-subtitle">
+              Everyday office suites, cloud workspaces, scheduling platforms, communication tools and
+              CRM systems used across workplace and practical tasks.
+            </p>
+          </div>
 
-              <ul className="tools-panel__list">
-                {practicalExperienceTools.map((tool) => (
-                  <li key={tool.id} className="tool-item">
-                    <div className="tool-item__top">
-                      <strong>{tool.name}</strong>
-                      <span className={`status-badge ${getReadinessBadgeClass(tool.label)}`}>
-                        {tool.label}
-                      </span>
+          <div className="tools-groups-grid">
+            {toolGroups.map((groupName) => {
+              const items = practicalExperienceTools.filter((t) => t.group === groupName);
+              return (
+                <div key={groupName} className="tools-panel card">
+                  <div className="tools-panel__head">
+                    <span className="tools-panel__icon" aria-hidden="true">
+                      <Wrench size={18} />
+                    </span>
+                    <div>
+                      <h3>{groupName}</h3>
+                      <small>{items.length} tools</small>
                     </div>
-                    <p>{tool.note}</p>
-                  </li>
-                ))}
-              </ul>
-            </div>
+                  </div>
 
-            {/* Tools to Develop Further */}
-            <div className="tools-panel card">
-              <div className="tools-panel__head">
-                <span className="tools-panel__icon" aria-hidden="true">
-                  <TrendingUp size={19} />
-                </span>
-                <div>
-                  <span className="eyebrow">Continuous Growth</span>
-                  <h2>Tools to Develop Further</h2>
-                  <p>
-                    Everyday office, cloud and communication tools I am actively strengthening
-                    through structured practice.
-                  </p>
+                  <ul className="tools-panel__list">
+                    {items.map((tool) => (
+                      <li key={tool.id} className="tool-item">
+                        <div className="tool-item__top">
+                          <strong>{tool.name}</strong>
+                          <span className={`status-badge ${getReadinessBadgeClass(tool.label)}`}>
+                            {tool.label}
+                          </span>
+                        </div>
+                        <p>{tool.note}</p>
+                      </li>
+                    ))}
+                  </ul>
                 </div>
-              </div>
-
-              <ul className="tools-panel__list">
-                {toolsToDevelopFurther.map((tool) => (
-                  <li key={tool.id} className="tool-item">
-                    <div className="tool-item__top">
-                      <strong>{tool.name}</strong>
-                      <span className={`status-badge ${getReadinessBadgeClass(tool.label)}`}>
-                        {tool.label}
-                      </span>
-                    </div>
-                    <p>{tool.note}</p>
-                  </li>
-                ))}
-              </ul>
-            </div>
+              );
+            })}
           </div>
 
           <BotanicalDivider />
